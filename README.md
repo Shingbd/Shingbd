@@ -17,7 +17,7 @@ I build the software that connects robot hardware to the rest of the system: dev
 
 - [Hipl](https://github.com/Shingbd/Hipl) — high-performance data and real-time control runtime for robotics (C++)
 - [duet](https://github.com/Shingbd/duet) — local-first Rust TUI for human–AI development: structured tasks, isolated worktrees, immutable diff review
-- [invest-dashboard](https://github.com/Shingbd/invest-dashboard) — Levain, the investment dashboard above
+- [Levain](https://invest.shingbd.cfd) — the investment dashboard above, live in production (source repository is private)
 - [smart-gateway](https://github.com/Shingbd/smart-gateway) — smart-home gateway bridging MQTT / Modbus / Zigbee, 100k+ log lines/sec (C, Linux)
 - [IP-Camera](https://github.com/Shingbd/IP-Camera) — RK3576 IP camera with on-device AI detection of abnormal human behavior
 
