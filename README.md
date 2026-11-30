@@ -30,8 +30,6 @@ Embedded software engineer in Shanghai (B.Eng. Electronic Information Engineerin
 
 C / C++17·20 · Python · Rust · Linux · Cyclone DDS · ROS · Zephyr / FreeRTOS · FFmpeg · Rockchip MPP · V4L2 · STM32 · Docker · PostgreSQL
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shingbd&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
 ## Contact
 
 shingbd@outlook.com
