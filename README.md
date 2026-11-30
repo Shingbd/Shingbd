@@ -1,30 +1,43 @@
+<div align="center">
+
 # Li Yuqiao
 
-**Embedded Software Engineer** — robot middleware & audio/video systems on Linux.
-Based in Shanghai · B.Eng. Electronic Information Engineering, Yan'an University (Class of 2027)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&lines=Embedded+Software+Engineer;Robot+Middleware+%7C+Audio+%26+Video;Zephyr+RTOS+Contributor;Indie+Product+Builder" alt="Typing SVG" />
 
-I build the software that connects robot hardware to the rest of the system: device middleware on RK3588, real-time actuator control over DDS, and hardware-accelerated video pipelines. I also contribute to open source and ship my own products end to end.
+</div>
+
+Embedded software engineer in Shanghai (B.Eng. Electronic Information Engineering, Yan'an University, Class of 2027). I build the software that connects robot hardware to the rest of the system — device middleware on RK3588, real-time actuator control over DDS, and hardware-accelerated video pipelines.
 
 ## Highlights
 
-- **Robot middleware (internship, Shanghai Zhuoyide)** — core developer of an RK3588 robot SDK that gives cameras, IMU, gamepad and battery boards one unified Cyclone DDS interface; full-chain testing with 0 frame loss and 0 publish errors.
-- **Actuator control (internship, Hangzhou Lingbu)** — C++17 / Cyclone DDS SDK driving 35 motors in real time at 200 Hz.
-- **9-channel vehicle NVR (technical lead)** — FFmpeg + Rockchip MPP pipeline with zero-copy frame handling and RTSP streaming; H.265 cut bandwidth by 14.4%–18.8%.
-- **Open source** — contributor to [Zephyr RTOS](https://github.com/zephyrproject-rtos/zephyr/pull/127169): fixed `port_get_direction` in the GPIO emulation driver and the two vendor drivers the extended test exposed.
-- **Indie product** — [Levain](https://invest.shingbd.cfd), a personal investment dashboard (TypeScript / Node.js / PostgreSQL) with exchange sync and an MCP server listed on the official MCP Registry — designed, built and operated solo.
+- **RK3588 robot SDK** (internship) — cameras, IMU, gamepad and battery boards behind one unified Cyclone DDS interface; 0 frame loss in full-chain testing
+- **Actuator SDK** (internship) — C++17 / Cyclone DDS driving 35 motors in real time at 200 Hz
+- **9-channel vehicle NVR** (technical lead) — FFmpeg + Rockchip MPP zero-copy pipeline; H.265 cut bandwidth by 14.4%–18.8%
+- **Zephyr RTOS contributor** — [PR #127169](https://github.com/zephyrproject-rtos/zephyr/pull/127169): a GPIO driver fix that also repaired two vendor drivers
 
-## Featured projects
+## Selected work
 
-- [Hipl](https://github.com/Shingbd/Hipl) — high-performance data and real-time control runtime for robotics (C++)
-- [duet](https://github.com/Shingbd/duet) — local-first Rust TUI for human–AI development: structured tasks, isolated worktrees, immutable diff review
-- [Levain](https://invest.shingbd.cfd) — the investment dashboard above, live in production (source repository is private)
-- [smart-gateway](https://github.com/Shingbd/smart-gateway) — smart-home gateway bridging MQTT / Modbus / Zigbee, 100k+ log lines/sec (C, Linux)
-- [IP-Camera](https://github.com/Shingbd/IP-Camera) — RK3576 IP camera with on-device AI detection of abnormal human behavior
+- [smart-gateway](https://github.com/Shingbd/smart-gateway) — multi-protocol smart-home gateway bridging MQTT / Modbus / Zigbee, 100k+ log lines/sec (C, Linux)
+- [IP-Camera](https://github.com/Shingbd/IP-Camera) — RK3576 camera with on-device AI detection of abnormal human behavior
+- [Levain](https://invest.shingbd.cfd) — personal investment dashboard with an MCP server, live in production (TypeScript / Node.js / PostgreSQL; source private)
+
+## Currently building
+
+- [duet](https://github.com/Shingbd/duet) — local-first Rust TUI for human–AI development *(work in progress)*
+- [Hipl](https://github.com/Shingbd/Hipl) — high-performance data and real-time control runtime for robotics *(work in progress)*
 
 ## Tech
 
-C / C++17·20 · Python · Rust · Linux (multithreading, IPC) · Cyclone DDS · ROS · Zephyr / FreeRTOS · FFmpeg · Rockchip MPP · V4L2 · STM32 · Docker · PostgreSQL
+C / C++17·20 · Python · Rust · Linux · Cyclone DDS · ROS · Zephyr / FreeRTOS · FFmpeg · Rockchip MPP · V4L2 · STM32 · Docker · PostgreSQL
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shingbd&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 ## Contact
 
 shingbd@outlook.com
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shingbd/Shingbd/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shingbd/Shingbd/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Shingbd/Shingbd/output/github-contribution-grid-snake.svg">
+</picture>
